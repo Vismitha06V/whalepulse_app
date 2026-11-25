@@ -19,6 +19,8 @@ export interface Transaction {
   toLabel: string;
   txType: TransactionType;
   hash: string;
+  isLive?: boolean;
+  explorerUrl?: string;
 }
 
 export interface WhaleTier {
@@ -37,6 +39,10 @@ export interface CoinInfo {
 }
 
 export interface PriceData {
+  [key: string]: number;
+}
+
+export interface PriceChanges {
   [key: string]: number;
 }
 
